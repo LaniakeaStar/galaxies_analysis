@@ -1,0 +1,22 @@
+# --- Datos y resultados pesados: NO van a GitHub ---
+figures/
+outputs/
+*.png
+*.jpg
+*.pdf
+*.mp4
+*.gif
+*.npy
+*.npz
+*.hdf5
+*.h5
+*.fits
+# snapshots de la simulación (por si alguna vez copias uno)
+AMNH.*
+PMR6_Host/
+
+# --- Basura de Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
