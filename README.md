@@ -1,4 +1,4 @@
-# IPRE 2027 — Perturbaciones de gas, estrellas y materia oscura en discos galácticos
+# IPRE 2027: Perturbaciones de gas, estrellas y materia oscura en discos galácticos
 
 Análisis de una simulación hidrodinámica (ChaNGa) de una galaxia tipo Vía Láctea
 
